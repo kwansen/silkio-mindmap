@@ -6,7 +6,7 @@ allowBuilds:
   esbuild: true
   sharp: true
 minimumReleaseAgeExclude:
-  - '@silkor/core@0.1.0'
+  - '@silkor/core@0.1.0 || 0.1.2'
   - '@silkor/plugin-clipboard@0.1.0'
   - '@silkor/plugin-command@0.1.0'
   - '@silkor/plugin-exporter@0.1.0'

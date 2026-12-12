@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@silkor/core':
-        specifier: ^0.1.0
-        version: 0.1.0
+        specifier: ^0.1.2
+        version: 0.1.2
       '@silkor/preset':
         specifier: ^0.1.0
         version: 0.1.0
@@ -38,7 +38,7 @@ importers:
         version: 0.9.1(vue@3.5.45(typescript@6.0.3))
       '@silkor/core':
         specifier: ^0.1.0
-        version: 0.1.0
+        version: 0.1.1
       '@silkor/preset':
         specifier: ^0.1.0
         version: 0.1.0
@@ -1185,6 +1185,14 @@ packages:
 
   '@silkor/core@0.1.0':
     resolution: {integrity: sha512-1u3hkV5ItM7SoxHgv7ZlvoMS11poDiuAg3IvYm47ew9sbw2bMBqmRDauqJKl2W+0k1Js+yU651w4zt9ZANlQDQ==}
+    engines: {node: '>=18'}
+
+  '@silkor/core@0.1.1':
+    resolution: {integrity: sha512-1S1qfC6g0kKVchBpDrudTY9M6zM2VG78zk7/4Gongpl6IUGelFEg3QTH5Ds/zMHPyXAOSF+Xa2PNT41LHoMJCQ==}
+    engines: {node: '>=18'}
+
+  '@silkor/core@0.1.2':
+    resolution: {integrity: sha512-XLmHzU6yjqH5MSiXRK2LaXgZUcmBZVe0z6yc52XIH/aZkgH/fKfYtRU4WGdpSypgT+4q8V+URkFPMeqaBnQh2A==}
     engines: {node: '>=18'}
 
   '@silkor/plugin-clipboard@0.1.0':
@@ -3906,6 +3914,10 @@ snapshots:
   '@shikijs/vscode-textmate@10.1.0': {}
 
   '@silkor/core@0.1.0': {}
+
+  '@silkor/core@0.1.1': {}
+
+  '@silkor/core@0.1.2': {}
 
   '@silkor/plugin-clipboard@0.1.0':
     dependencies:

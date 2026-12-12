@@ -19,7 +19,7 @@
     "version-packages": "changeset version"
   },
   "dependencies": {
-    "@silkor/core": "^0.1.0",
+    "@silkor/core": "^0.1.2",
     "@silkor/preset": "^0.1.0"
   },
   "devDependencies": {
