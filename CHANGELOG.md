@@ -1,5 +1,11 @@
 # silkio-mindmap
 
+## 0.1.4
+
+### Patch Changes
+
+- [`460b3b8`](https://github.com/kwansen/silkio-mindmap/commit/460b3b8ee3219f563649bba8f6a144cfd39da363) Thanks [@NEXINEW](https://github.com/NEXINEW)! - 修复拖动节点后后代样式没有重设的问题
+
 ## 0.1.3
 
 ### Patch Changes
