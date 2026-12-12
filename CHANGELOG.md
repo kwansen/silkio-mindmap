@@ -1,5 +1,15 @@
 # silkio-mindmap
 
+## 0.1.2
+
+### Patch Changes
+
+- [`1a3712e`](https://github.com/kwansen/silkio-mindmap/commit/1a3712e73fe291ba044bbe0b585a97a98a162b2a) Thanks [@NEXINEW](https://github.com/NEXINEW)! - 修复隐藏功能导致某些节点点击失效的问题
+
+- [`103b5d3`](https://github.com/kwansen/silkio-mindmap/commit/103b5d3ddfe49282ea1991bd35aa8a0712a51c04) Thanks [@NEXINEW](https://github.com/NEXINEW)! - 更新依赖
+
+- [`51ec390`](https://github.com/kwansen/silkio-mindmap/commit/51ec390862c1cb2b1d3d52f7adb7f36726b25e8e) Thanks [@NEXINEW](https://github.com/NEXINEW)! - 修复
+
 ## 0.1.1
 
 ### Patch Changes
