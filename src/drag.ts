@@ -470,6 +470,38 @@ export class DragInteractions {
           oldEdge,
           newEdge: this.deps.model.createEdge(parent, n),
         });
+        // 子树后代级数样式重设：换父后整个子树深度平移，仅规整被拖节点自身会让
+        // 后代保留原级数样式；按相对深度逐个定格（多选时父级同选的后代虽跟随
+        // 父级挂载、不单独换父，其级数样式同样需要此处补条目重设）
+        const restyleDescendants = (p: Text, rel: number) => {
+          for (const c of p.children as Text[]) {
+            const cp = c.parent as Text;
+            const cStyle = this.deps.model.styleOf(c);
+            invariant(cStyle, "commitDrop: 节点缺少层级样式");
+            // 后代不换父不换线（newEdge === oldEdge，命令工厂自动跳过换线），
+            // 仅按新级数默认样式与用户自定义样式合并重设
+            const cEdge = this.deps.model.edges.find(
+              (e) => e.fromNode === cp && e.toNode === c,
+            );
+            invariant(cEdge, "commitDrop: 未找到后代节点的父子连线");
+            moves.push({
+              node: c,
+              oldParent: cp,
+              oldIndex: cp.children.indexOf(c),
+              newParent: cp,
+              newIndex: cp.children.indexOf(c),
+              oldStyle: cStyle,
+              newStyle: {
+                ...this.deps.model.levelStyle(this.deps.model.depthOf(parent) + 1 + rel + 1),
+                ...this.deps.model.customStyleOf(c),
+              },
+              oldEdge: cEdge,
+              newEdge: cEdge,
+            });
+            restyleDescendants(c, rel + 1);
+          }
+        };
+        restyleDescendants(n, 0);
       }
       // 移动命令（工厂统一形状）：多选目标合并为一条，undo 一次全回退（逆序插回，防同父索引失效）
       this.deps.history.exec(makeMoveCommand(this.deps, moves));
