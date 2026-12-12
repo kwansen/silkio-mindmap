@@ -1,5 +1,11 @@
 # silkio-mindmap
 
+## 0.1.3
+
+### Patch Changes
+
+- [`0017ede`](https://github.com/kwansen/silkio-mindmap/commit/0017ede86bf53b4098bce510d55f3ca8d3b8ac71) Thanks [@NEXINEW](https://github.com/NEXINEW)! - 更新依赖至1.0.0
+
 ## 0.1.2
 
 ### Patch Changes
