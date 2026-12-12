@@ -11,27 +11,6 @@ importers:
       '@silkor/core':
         specifier: ^1.0.0
         version: 1.0.0
-      '@silkor/plugin-clipboard':
-        specifier: 1.0.0
-        version: 1.0.0(@silkor/core@1.0.0)
-      '@silkor/plugin-command':
-        specifier: 1.0.0
-        version: 1.0.0(@silkor/core@1.0.0)
-      '@silkor/plugin-exporter':
-        specifier: 1.0.0
-        version: 1.0.0(@silkor/core@1.0.0)
-      '@silkor/plugin-history':
-        specifier: 1.0.0
-        version: 1.0.0(@silkor/core@1.0.0)
-      '@silkor/plugin-interaction':
-        specifier: 1.0.0
-        version: 1.0.0(@silkor/core@1.0.0)
-      '@silkor/plugin-text-editor':
-        specifier: 1.0.0
-        version: 1.0.0(@silkor/core@1.0.0)
-      '@silkor/plugin-viewport':
-        specifier: 1.0.0
-        version: 1.0.0(@silkor/core@1.0.0)
       '@silkor/preset':
         specifier: ^1.0.0
         version: 1.0.0(@silkor/core@1.0.0)(@silkor/plugin-clipboard@1.0.0(@silkor/core@1.0.0))(@silkor/plugin-command@1.0.0(@silkor/core@1.0.0))(@silkor/plugin-exporter@1.0.0(@silkor/core@1.0.0))(@silkor/plugin-history@1.0.0(@silkor/core@1.0.0))(@silkor/plugin-interaction@1.0.0(@silkor/core@1.0.0))(@silkor/plugin-selection@1.0.0(@silkor/core@1.0.0))(@silkor/plugin-text-editor@1.0.0(@silkor/core@1.0.0))(@silkor/plugin-viewport@1.0.0(@silkor/core@1.0.0))
